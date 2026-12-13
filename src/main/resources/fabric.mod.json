@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "lauracoffee",
+  "version": "${version}",
+  "name": "Laura Coffee Mod",
+  "description": "3D Laura Coffee Box, 10 Coffee Packets, Craftable 3D Glass Cup & Brewing Animation!",
+  "authors": [
+    "MythicDev"
+  ],
+  "license": "MIT",
+  "icon": "assets/lauracoffee/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.lauracoffee.LauraCoffeeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
